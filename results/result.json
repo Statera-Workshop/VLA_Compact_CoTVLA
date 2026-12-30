@@ -1,0 +1,17 @@
+{
+ "name": "rob4_cot_vla",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.6035,
+ "chance": 0.8008,
+ "first10_loss": 3.69488,
+ "last10_loss": 0.26333,
+ "gpu_h": 0.066,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 11:18",
+ "notes": "CoT-VLA (Zhao et al. 2025): tokens of a visual sub-goal are generated first, then the action tokens, in one causal token model; open loop, normalised actions; 10.0 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
